@@ -77,3 +77,14 @@ class GeminiParseTest {
         assertEquals("Allium ursinum", r.alternatives.first().second)
     }
 }
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34])
+class PhotosTest {
+    @Test fun everyPlantHasBundledPhoto() {
+        Repo.load(androidx.test.core.app.ApplicationProvider.getApplicationContext())
+        val missing = Repo.all.filter { Repo.credits[it.id] == null }.map { it.id }
+        assertTrue("missing: $missing", missing.isEmpty())
+        Repo.credits.values.forEach { assertTrue(it.license.isNotBlank()) }
+    }
+}
