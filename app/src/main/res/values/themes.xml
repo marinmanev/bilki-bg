@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Bilki" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8FBF2</item>
+    </style>
+</resources>
