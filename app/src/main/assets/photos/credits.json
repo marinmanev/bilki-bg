@@ -1,1 +1,659 @@
-[]
+[
+  {
+    "id": "laika",
+    "file": "laika.jpg",
+    "title": "File:Matricaria February 2008-1.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg"
+  },
+  {
+    "id": "kantarion",
+    "file": "kantarion.jpg",
+    "title": "File:(MHNT) Hypericum perforatum flower and buttons.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg"
+  },
+  {
+    "id": "mashterka",
+    "file": "mashterka.jpg",
+    "title": "File:Thymus serpyllum kz04.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thymus_serpyllum_kz04.jpg"
+  },
+  {
+    "id": "rigan",
+    "file": "rigan.jpg",
+    "title": "File:Origanum vulgare - harilik pune.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Origanum_vulgare_-_harilik_pune.jpg"
+  },
+  {
+    "id": "menta",
+    "file": "menta.jpg",
+    "title": "File:Minze.jpg",
+    "author": "Simon Eugster --Simon 13:07, 2 July 2006 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Minze.jpg"
+  },
+  {
+    "id": "matochina",
+    "file": "matochina.jpg",
+    "title": "File:Lemon balm plant.jpg",
+    "author": "Amitchell125",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_balm_plant.jpg"
+  },
+  {
+    "id": "lipa",
+    "file": "lipa.jpg",
+    "title": "File:Tilia tomentosa Lipa srebrzysta 2024-05-10 03.jpg",
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2024-05-10_03.jpg"
+  },
+  {
+    "id": "chern_baz",
+    "file": "chern_baz.jpg",
+    "title": "File:Sambucus nigra 004.jpg",
+    "author": "Willow",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg"
+  },
+  {
+    "id": "shipka",
+    "file": "shipka.jpg",
+    "title": "File:Divlja ruza cvijet 270508.jpg",
+    "author": "Roberta F.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Divlja_ruza_cvijet_270508.jpg"
+  },
+  {
+    "id": "glog",
+    "file": "glog.jpg",
+    "title": "File:Hawthorn fruit.JPG",
+    "author": "Elstro",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hawthorn_fruit.JPG"
+  },
+  {
+    "id": "ravnets",
+    "file": "ravnets.jpg",
+    "title": "File:Achillea millefolium (bright).jpg",
+    "author": "SAplants",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Achillea_millefolium_(bright).jpg"
+  },
+  {
+    "id": "kopriva",
+    "file": "kopriva.jpg",
+    "title": "File:Fen nettle (Urtica dioica ssp. galeopsifolia) - geograph.org.uk - 5423125.jpg",
+    "author": "Evelyn Simak",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fen_nettle_(Urtica_dioica_ssp._galeopsifolia)_-_geograph.org.uk_-_5423125.jpg"
+  },
+  {
+    "id": "zhivovlyak",
+    "file": "zhivovlyak.jpg",
+    "title": "File:Ribwort 600.jpg",
+    "author": "sannse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ribwort_600.jpg"
+  },
+  {
+    "id": "mechi_luk",
+    "file": "mechi_luk.jpg",
+    "title": "File:Photo of Allium Ursinum, wild garlic, north-west Hampshire, UK, May 2014.jpg",
+    "author": "Rodolph",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Photo_of_Allium_Ursinum,_wild_garlic,_north-west_Hampshire,_UK,_May_2014.jpg"
+  },
+  {
+    "id": "ruzha",
+    "file": "ruzha.jpg",
+    "title": "File:Althaea officinalis kz06.jpg",
+    "author": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Althaea_officinalis_kz06.jpg"
+  },
+  {
+    "id": "lopen",
+    "file": "lopen.jpg",
+    "title": "File:Starr 040723-0030 Verbascum thapsus.jpg",
+    "author": "Forest & Kim Starr",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Starr_040723-0030_Verbascum_thapsus.jpg"
+  },
+  {
+    "id": "zaraslich",
+    "file": "zaraslich.jpg",
+    "title": "File:Symphytum officinale 01.jpg",
+    "author": "Agnieszka Kwiecień (Nova)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Symphytum_officinale_01.jpg"
+  },
+  {
+    "id": "gluharche",
+    "file": "gluharche.jpg",
+    "title": "File:Taraxacum officinale 001.JPG",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taraxacum_officinale_001.JPG"
+  },
+  {
+    "id": "neven",
+    "file": "neven.jpg",
+    "title": "File:Calendula officinalis, pot marigold.JPG",
+    "author": "Betty Cai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calendula_officinalis,_pot_marigold.JPG"
+  },
+  {
+    "id": "sinya_zhlachka",
+    "file": "sinya_zhlachka.jpg",
+    "title": "File:Cichorium intybus - amantedarmanin - 129658822.jpeg",
+    "author": "amantedarmanin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cichorium_intybus_-_amantedarmanin_-_129658822.jpeg"
+  },
+  {
+    "id": "lavandula",
+    "file": "lavandula.jpg",
+    "title": "File:Lavandula angustifolia in Sedovo 1.jpg",
+    "author": "Andrey Butko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg"
+  },
+  {
+    "id": "roza",
+    "file": "roza.jpg",
+    "title": "File:مراسم گلابگیری در قمصر کاشان Golabgiri (\"making Rosewater\") - Ghamsar- Kashan- Iran 19.jpg",
+    "author": "Mostafameraji",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B1%D8%A7%D8%B3%D9%85_%DA%AF%D9%84%D8%A7%D8%A8%DA%AF%DB%8C%D8%B1%DB%8C_%D8%AF%D8%B1_%D9%82%D9%85%D8%B5%D8%B1_%DA%A9%D8%A7%D8%B4%D8%A7%D9%86_Golabgiri_(%22making_Rosewater%22)_-_Ghamsar-_Kashan-_Iran_19.jpg"
+  },
+  {
+    "id": "mursalski",
+    "file": "mursalski.jpg",
+    "title": "File:Sideritis scardica - Botanischer Garten München-Nymphenburg - DSC07698.JPG",
+    "author": "Daderot",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sideritis_scardica_-_Botanischer_Garten_M%C3%BCnchen-Nymphenburg_-_DSC07698.JPG"
+  },
+  {
+    "id": "tintyava",
+    "file": "tintyava.jpg",
+    "title": "File:Gentiana lutea 090705.jpg",
+    "author": "Bernd Haynold",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Gentiana_lutea_090705.jpg"
+  },
+  {
+    "id": "iglika",
+    "file": "iglika.jpg",
+    "title": "File:Primula veris 230405.jpg",
+    "author": "Picture taken by BerndH",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Primula_veris_230405.jpg"
+  },
+  {
+    "id": "borovinka",
+    "file": "borovinka.jpg",
+    "title": "File:Vaccinium myrtillus 30999834.jpg",
+    "author": "Татьяна Прозорова",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus_30999834.jpg"
+  },
+  {
+    "id": "podbel",
+    "file": "podbel.jpg",
+    "title": "File:Coltsfoot.jpg",
+    "author": "Andreas Trepte",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Coltsfoot.jpg"
+  },
+  {
+    "id": "ovcharska",
+    "file": "ovcharska.jpg",
+    "title": "File:A Field of Shepherd’s-purse.jpg",
+    "author": "SaltySemanticSchmuck",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Field_of_Shepherd%E2%80%99s-purse.jpg"
+  },
+  {
+    "id": "hvosht",
+    "file": "hvosht.jpg",
+    "title": "File:Equisetum arvense foliage.jpg",
+    "author": "MPF",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_arvense_foliage.jpg"
+  },
+  {
+    "id": "pelin",
+    "file": "pelin.jpg",
+    "title": "File:Artemisia absinthium P1210748.jpg",
+    "author": "David Monniaux",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Artemisia_absinthium_P1210748.jpg"
+  },
+  {
+    "id": "zdravets",
+    "file": "zdravets.jpg",
+    "title": "File:Geranium macrorrhizum flowers.jpg",
+    "author": "Hardyplants at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Geranium_macrorrhizum_flowers.jpg"
+  },
+  {
+    "id": "oreh",
+    "file": "oreh.jpg",
+    "title": "File:Noyer centenaire en automne.JPG",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyer_centenaire_en_automne.JPG"
+  },
+  {
+    "id": "yagoda",
+    "file": "yagoda.jpg",
+    "title": "File:Fragaria vesca fruit - Keila.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fragaria_vesca_fruit_-_Keila.jpg"
+  },
+  {
+    "id": "malina",
+    "file": "malina.jpg",
+    "title": "File:Fertődi kármin málna.JPG",
+    "author": "Kollányi Gábor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fert%C5%91di_k%C3%A1rmin_m%C3%A1lna.JPG"
+  },
+  {
+    "id": "mecho_grozde",
+    "file": "mecho_grozde.jpg",
+    "title": "File:Arctostaphylos uva-ursi 25924.JPG",
+    "author": "Walter Siegmund",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Arctostaphylos_uva-ursi_25924.JPG"
+  },
+  {
+    "id": "gradinski_chai",
+    "file": "gradinski_chai.jpg",
+    "title": "File:(MHNT) Salvia officinalis flowers.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Salvia_officinalis_flowers.jpg"
+  },
+  {
+    "id": "chubritsa",
+    "file": "chubritsa.jpg",
+    "title": "File:Satureja hortensis bgiu.jpg",
+    "author": "No machine-readable author provided. Bogdan assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Satureja_hortensis_bgiu.jpg"
+  },
+  {
+    "id": "hmel",
+    "file": "hmel.jpg",
+    "title": "File:Inflorescences femelles de houblon (Humulus lupulus) 01.jpg",
+    "author": "JackyM59",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inflorescences_femelles_de_houblon_(Humulus_lupulus)_01.jpg"
+  },
+  {
+    "id": "valeriana",
+    "file": "valeriana.jpg",
+    "title": "File:Valeriana officinalis inflorescence - Niitvälja.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valeriana_officinalis_inflorescence_-_Niitv%C3%A4lja.jpg"
+  },
+  {
+    "id": "babini_zabi",
+    "file": "babini_zabi.jpg",
+    "title": "File:Tribulus terrestris (Family Zygophyllaceae).jpg",
+    "author": "Juan Carlos Fonseca Mata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tribulus_terrestris_(Family_Zygophyllaceae).jpg"
+  },
+  {
+    "id": "shapiche",
+    "file": "shapiche.jpg",
+    "title": "File:Alchemilla vulgaris with raindrops.jpg",
+    "author": "Ansgar Koreng",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Alchemilla_vulgaris_with_raindrops.jpg"
+  },
+  {
+    "id": "komuniga",
+    "file": "komuniga.jpg",
+    "title": "File:Bombus lapidarius - Melilotus officinalis - Tallinn.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bombus_lapidarius_-_Melilotus_officinalis_-_Tallinn.jpg"
+  },
+  {
+    "id": "trnka",
+    "file": "trnka.jpg",
+    "title": "File:Closeup of blackthorn aka sloe aka prunus spinosa sweden 20050924.jpg",
+    "author": "Martin Olsson (mnemo on en/sv wikipedia and commons, martin@minimum.se)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_blackthorn_aka_sloe_aka_prunus_spinosa_sweden_20050924.jpg"
+  },
+  {
+    "id": "dryan",
+    "file": "dryan.jpg",
+    "title": "File:CornusMas Fruits 01.jpg",
+    "author": "B.navez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:CornusMas_Fruits_01.jpg"
+  },
+  {
+    "id": "breza",
+    "file": "breza.jpg",
+    "title": "File:Betula pendula Finland.jpg",
+    "author": "Percita at Flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg"
+  },
+  {
+    "id": "kamshik",
+    "file": "kamshik.jpg",
+    "title": "File:Agrimony (Agrimonia eupatoria) - geograph.org.uk - 6910254.jpg",
+    "author": "Alan Murray-Rust",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agrimony_(Agrimonia_eupatoria)_-_geograph.org.uk_-_6910254.jpg"
+  },
+  {
+    "id": "vratiga",
+    "file": "vratiga.jpg",
+    "title": "File:Tanacetum vulgare - harilik soolikarohi Keilas2.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tanacetum_vulgare_-_harilik_soolikarohi_Keilas2.jpg"
+  },
+  {
+    "id": "bilka_imel",
+    "file": "bilka_imel.jpg",
+    "title": "File:Viscum album 2026 G1.jpg",
+    "author": "George Chernilevsky",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg"
+  },
+  {
+    "id": "mrazovets",
+    "file": "mrazovets.jpg",
+    "title": "File:Colchicum autumnale.jpg",
+    "author": "Stemonitis",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale.jpg"
+  },
+  {
+    "id": "momina_salza",
+    "file": "momina_salza.jpg",
+    "title": "File:Convallaria majalis inflorescence - Keila.jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg"
+  },
+  {
+    "id": "buchinish",
+    "file": "buchinish.jpg",
+    "title": "File:Conium.jpg",
+    "author": "",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Conium.jpg"
+  },
+  {
+    "id": "voden_buchinish",
+    "file": "voden_buchinish.jpg",
+    "title": "File:Cicuta virosa 214078204.jpg",
+    "author": "Валерия Ковалева",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cicuta_virosa_214078204.jpg"
+  },
+  {
+    "id": "ludo_bile",
+    "file": "ludo_bile.jpg",
+    "title": "File:Atropa belladonna (16627871072).jpg",
+    "author": "Joan Simon from Barcelona, España",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atropa_belladonna_(16627871072).jpg"
+  },
+  {
+    "id": "tatul",
+    "file": "tatul.jpg",
+    "title": "File:Datura stramonium 2 (2005 07 07).jpg",
+    "author": "No machine-readable author provided. Taka assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_2_(2005_07_07).jpg"
+  },
+  {
+    "id": "blyan",
+    "file": "blyan.jpg",
+    "title": "File:Henbane1.JPG",
+    "author": "Chilepine (talk · contribs)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Henbane1.JPG"
+  },
+  {
+    "id": "naprastnik",
+    "file": "naprastnik.jpg",
+    "title": "File:Digitalis lanata 1.JPG",
+    "author": "User:Haplochromis",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Digitalis_lanata_1.JPG"
+  },
+  {
+    "id": "chemerika",
+    "file": "chemerika.jpg",
+    "title": "File:Veratrum album Aubrac.JPG",
+    "author": "Planchon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Veratrum_album_Aubrac.JPG"
+  },
+  {
+    "id": "samakitka",
+    "file": "samakitka.jpg",
+    "title": "File:Aconitum napellus 230705.jpg",
+    "author": "Bernd Haynold",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Aconitum_napellus_230705.jpg"
+  },
+  {
+    "id": "bazak",
+    "file": "bazak.jpg",
+    "title": "File:Sambucus ebulus bgiu.jpg",
+    "author": "No machine-readable author provided. Bogdan assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sambucus_ebulus_bgiu.jpg"
+  },
+  {
+    "id": "tis",
+    "file": "tis.jpg",
+    "title": "File:Taxus baccata MHNT.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT.jpg"
+  },
+  {
+    "id": "brashlyan",
+    "file": "brashlyan.jpg",
+    "title": "File:Hedera helix Dover.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg"
+  },
+  {
+    "id": "valcha_yabalka",
+    "file": "valcha_yabalka.jpg",
+    "title": "File:Azille - Aristolochia clematitis 02.jpg",
+    "author": "Tylwyth Eldar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Azille_-_Aristolochia_clematitis_02.jpg"
+  },
+  {
+    "id": "goritsvete",
+    "file": "goritsvete.jpg",
+    "title": "File:Adonis vernalis gonsenheim.jpg",
+    "author": "Martin Bahmann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Adonis_vernalis_gonsenheim.jpg"
+  },
+  {
+    "id": "blaten_hvosht",
+    "file": "blaten_hvosht.jpg",
+    "title": "File:Equisetum palustre Trefdraeth 2025.jpg",
+    "author": "Kieran Roy Powell",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equisetum_palustre_Trefdraeth_2025.jpg"
+  },
+  {
+    "id": "brionia",
+    "file": "brionia.jpg",
+    "title": "File:Bryonia alba1pl.jpg",
+    "author": "Aung",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryonia_alba1pl.jpg"
+  },
+  {
+    "id": "chashkodryan",
+    "file": "chashkodryan.jpg",
+    "title": "File:Euonymus europaeus 2024 G2.jpg",
+    "author": "George Chernilevsky",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euonymus_europaeus_2024_G2.jpg"
+  },
+  {
+    "id": "mlechka",
+    "file": "mlechka.jpg",
+    "title": "File:(MHNT) Euphorbia cyparissias Inflorescence and leaves.jpg",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Euphorbia_cyparissias_Inflorescence_and_leaves.jpg"
+  },
+  {
+    "id": "oleandar",
+    "file": "oleandar.jpg",
+    "title": "File:Nerium oleander flowers leaves.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg"
+  },
+  {
+    "id": "ritsin",
+    "file": "ritsin.jpg",
+    "title": "File:Ricinus March 2010-1.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ricinus_March_2010-1.jpg"
+  },
+  {
+    "id": "bial_tran",
+    "file": "bial_tran.jpg",
+    "title": "File:Silybum marianum - Tenerife 01.jpg",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silybum_marianum_-_Tenerife_01.jpg"
+  },
+  {
+    "id": "kucheshki_magdanoz",
+    "file": "kucheshki_magdanoz.jpg",
+    "title": "File:Aethusa cynapium 002.JPG",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aethusa_cynapium_002.JPG"
+  },
+  {
+    "id": "kukuryak",
+    "file": "kukuryak.jpg",
+    "title": "File:Helleborus odorus.jpg",
+    "author": "Claire H. from New York City, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Helleborus_odorus.jpg"
+  },
+  {
+    "id": "lyutiche",
+    "file": "lyutiche.jpg",
+    "title": "File:Scherpe boterbloem (Ranunculus acris) 01.JPG",
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scherpe_boterbloem_(Ranunculus_acris)_01.JPG"
+  }
+]
